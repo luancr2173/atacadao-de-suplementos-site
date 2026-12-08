@@ -10,6 +10,12 @@ CHECK = r'''() => {
  document.querySelectorAll('p,li,dd,figcaption').forEach(e=>{ const r=e.getBoundingClientRect(), lh=parseFloat(getComputedStyle(e).lineHeight)||20;
    if(r.width>0 && r.width<140 && r.height>lh*3.2 && e.textContent.trim().length>30) f.push('texto espremido ('+Math.round(r.width)+'px): '+e.textContent.trim().slice(0,50)) });
  document.querySelectorAll('h1,h2,h3,.btn,.card,.tag').forEach(e=>{ if(e.scrollWidth>e.clientWidth+2 && getComputedStyle(e).overflow!=='hidden') f.push('texto vazando: '+e.textContent.trim().slice(0,40)) });
+ document.querySelectorAll('body *').forEach(e=>{ if(e.closest('[aria-hidden=true],.mnav,.gal,.strip,.mq,[data-split],svg,canvas,.wa-float,.pot-hint')) return;
+   const t=[...e.childNodes].some(n=>n.nodeType===3&&n.textContent.trim()); if(!t) return;
+   const r=e.getBoundingClientRect(); if(!r.width) return;
+   let p=e.parentElement; while(p && getComputedStyle(p).display==='inline') p=p.parentElement; if(!p) return;
+   const q=p.getBoundingClientRect(), cs=getComputedStyle(p), pr=q.right-parseFloat(cs.borderRightWidth);
+   if(r.right>pr+2 || r.left<q.left-2) f.push('texto passa da caixa ('+Math.round(Math.max(r.right-pr,q.left-r.left))+'px): '+e.textContent.trim().slice(0,40)) });
  const box=[...document.querySelectorAll('h1,h2,h3,.btn')].filter(e=>e.offsetParent && !e.closest('[aria-hidden=true],.mnav')).map(e=>[e,e.getBoundingClientRect()]);
  for(let i=0;i<box.length;i++) for(let j=i+1;j<box.length;j++){ const [a,r]=box[i],[b,s]=box[j];
    if(a.contains(b)||b.contains(a)) continue; const x=Math.min(r.right,s.right)-Math.max(r.left,s.left), y=Math.min(r.bottom,s.bottom)-Math.max(r.top,s.top);

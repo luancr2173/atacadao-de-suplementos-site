@@ -166,7 +166,9 @@ section,footer{position:relative;z-index:2}
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .nums div{padding:34px 22px;border-left:1px solid var(--line)}
 .nums div:first-child{border-left:0}
-.nums b{display:block;font-family:var(--disp);font-style:italic;font-weight:800;font-size:clamp(48px,6vw,84px);line-height:.9;white-space:nowrap}
+.nums b{display:block;font-family:var(--disp);font-style:italic;font-weight:800;font-size:clamp(44px,5vw,80px);line-height:.9;white-space:nowrap}
+.nums b small{font-size:.34em;color:var(--mute);font-weight:700;margin-right:.18em}
+.nums div{overflow:hidden}
 .nums b em{font-style:italic;color:var(--red2)}
 .nums span{color:var(--mute);font-size:15px}
 @media(max-width:760px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nums div:nth-child(3){border-left:0}.nums div:nth-child(n+3){border-top:1px solid var(--line)}}

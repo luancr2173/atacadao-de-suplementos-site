@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atacadão de Suplemento</title>
+<meta name="claude:search" content="Site de uma rede de lojas de suplementos em Brasília, com preto e vermelho, um pote de whey 3D que gira e acompanha a rolagem, ofertas, categorias e lojas. Lembra o site de uma loja de suplementos ou de uma rede de varejo fitness.">
+<meta name="description" content="Rede de suplementos com preço de atacado em Brasília: +15 mil itens, até 30% off e entrega grátis em todo o DF em até 24h.">
+<meta name="theme-color" content="#0A0A0C">
+<link rel="icon" href="img/logo-as.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800;1,900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><img src="img/logo-as-white.png" alt=""></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html" aria-label="Atacadão de Suplemento, início"><img src="img/logo-as.png" alt=""><b>Atacadão<small>de suplemento</small></b></a>
+<nav class="nav" aria-label="Principal"><a href="index.html" aria-current=page>Início</a><a href="produtos.html">Produtos</a><a href="ofertas.html">Ofertas</a><a href="lojas.html">Lojas e entrega</a><a href="sobre.html">Quem somos</a></nav>
+<a class="btn sm" href="https://wa.me/556136863712?text=Oi%2C%20Atacad%C3%A3o%21%20Vim%20pelo%20site%20e%20quero%20ajuda%20para%20escolher%20meus%20suplementos."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>WhatsApp</a>
+<button class="burger" aria-label="Abrir menu" aria-expanded="false"><span></span></button>
+</div></header>
+<nav class="mnav" aria-label="Menu"><a href="index.html" aria-current=page>Início</a><a href="produtos.html">Produtos</a><a href="ofertas.html">Ofertas</a><a href="lojas.html">Lojas e entrega</a><a href="sobre.html">Quem somos</a><a class="btn" href="https://wa.me/556136863712?text=Oi%2C%20Atacad%C3%A3o%21%20Vim%20pelo%20site%20e%20quero%20ajuda%20para%20escolher%20meus%20suplementos."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Chamar no WhatsApp</a></nav>
+<main>
+<section class="hero" data-kb=".5,-.04,.66" data-kbm=".46,.42,.42"><div class="slashes" aria-hidden="true"><i style="--l:52%;--w:120px;--o:.22"></i><i style="--l:70%;--w:40px;--o:.35;--d:-3s"></i><i style="--l:84%;--w:160px;--o:.12;--d:-5s"></i><i style="--l:18%;--w:30px;--o:.12;--d:-2s"></i></div>
+<div class="wrap hero-grid">
+<div>
+<div class="kicker">A melhor rede de suplementos do DF</div>
+<h1 data-split><span class="ln">Suplemento</span><span class="ln">com preço</span><span class="ln red">de atacado.</span></h1>
+<p class="lead rv" style="--dl:.5s">Mais de 15 mil itens com até 30% de desconto, preço direto da fábrica e entrega grátis em todo o DF em até 24h.</p>
+<div class="row rv" style="--dl:.65s"><a class="btn shine" data-magnet href="https://wa.me/556136863712?text=Oi%2C%20Atacad%C3%A3o%21%20Vim%20pelo%20site%20e%20quero%20ajuda%20para%20escolher%20meus%20suplementos."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Chamar no WhatsApp</a><a class="btn ghost" href="ofertas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9Z"/><circle cx="8" cy="8" r="1.6"/></svg>Ver ofertas</a></div>
+<div class="proof rv" style="--dl:.8s"><div><b data-count="15" data-suf=" mil+">0</b>itens na loja</div><div><b>24h</b>entrega grátis no DF</div><div><b data-count="4">0</b>lojas em Brasília</div></div>
+</div>
+<div class="hero-pic rv below" style="--dl:.3s"><div class="ph"><img src="img/team-as.jpg" alt="Creatina e outros suplementos sobre o balcão #TEAM AS do Atacadão" fetchpriority="high"></div><div class="stamp"><span class="tag">Preço de fábrica</span></div></div>
+</div></section>
+<section class="strip " aria-hidden="true"><div class="track" data-marquee="-1" data-speed="70"><span class="item">Preço de fábrica<i>✦</i></span><span class="item">Entrega grátis em 24h<i>✦</i></span><span class="item">+15 mil itens<i>✦</i></span><span class="item">Até 30% off<i>✦</i></span><span class="item">Asa Norte e Asa Sul<i>✦</i></span></div></section>
+
+<section class="band" data-kb="1.6,.3,.5" data-kbm="1.4,.8,0"><div class="wrap">
+<div class="head"><div><div class="kicker">Por que o Atacadão</div><h2 data-split>Chega de pagar caro na sua suplementação.</h2></div><p class="rv">A gente derrubou os preços direto da fábrica. E tem gente de verdade para te ajudar a escolher, na loja ou no WhatsApp.</p></div>
+<div class="cards">
+<article class="card rv"><span class="big">01</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9Z"/><circle cx="8" cy="8" r="1.6"/></svg></div><h3>Preço de atacado</h3><p>Desconto de verdade em produto de verdade, com até 30% off espalhado pela loja inteira.</p></article>
+<article class="card rv" style="--dl:.08s"><span class="big">02</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Atendimento especializado</h3><p>Na loja física você recebe uma consultoria para o seu shape. No online, fala direto com nossos especialistas.</p></article>
+<article class="card rv" style="--dl:.16s"><span class="big">03</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Não compre no escuro</h3><p>Venha ver o produto nas prateleiras ou receba em casa: entrega grátis em todo o DF em até 24h.</p></article>
+</div></div></section>
+
+<section class="band" style="padding-top:0" data-kb="1.4,.2,0"><div class="wrap">
+<div class="head"><div><div class="kicker">Categorias</div><h2 data-split>Tudo para o seu treino em um lugar só.</h2></div><p class="rv">Escolha a categoria e peça o preço do dia pelo WhatsApp. Se preferir, passe numa das lojas.</p></div>
+<div class="bento"><a class="cat c-wide c-tall has-img rv" style="--dl:0.0s" href="produtos.html#whey"><img src="img/isobeef.jpg" alt="" loading="lazy"><span class="num">01</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><h3>Proteínas</h3><p>Whey concentrado, isolado e proteína de carne para bater a meta do dia.</p></a><a class="cat  has-img rv" style="--dl:0.06s" href="produtos.html#creatina"><img src="img/prateleira.jpg" alt="" loading="lazy"><span class="num">02</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><h3>Creatina</h3><p>Pura, em pó ou cápsula, das marcas que você já conhece.</p></a><a class="cat  has-img rv" style="--dl:0.12s" href="produtos.html#pre-treino"><img src="img/pre-treino.jpg" alt="" loading="lazy"><span class="num">03</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><h3>Pré-treino</h3><p>Energia e foco para o treino render.</p></a><a class="cat  rv" style="--dl:0.18s" href="produtos.html#termogenicos"><span class="num">04</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><h3>Termogênicos</h3><p>Para quem está na fase de definição.</p></a><a class="cat  rv" style="--dl:0.24s" href="produtos.html#aminoacidos"><span class="num">05</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><h3>Aminoácidos</h3><p>Glutamina, BCAA e companhia para a recuperação.</p></a><a class="cat c-wide rv" style="--dl:0.3s" href="produtos.html#vitaminas"><span class="num">06</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><h3>Vitaminas e saúde</h3><p>Multivitamínicos, ômega 3 e o básico do dia a dia.</p></a></div>
+</div></section>
+
+<section class="band promo" data-kb="1.4,0,0"><div class="wrap">
+<div><span class="tag dark rv">Queimão de Dezembro</span><h2 data-split style="margin-top:18px">Leve 3, pague 2.</h2>
+<p class="lead rv">Escolha três produtos participantes e o de menor valor sai de graça. É a hora de abastecer o estoque e começar 2027 com tudo.</p>
+<div class="row rv"><a class="btn white" href="ofertas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Simular meu combo</a><a class="btn ghost" href="https://wa.me/556136863712?text=Oi%21%20Quais%20produtos%20participam%20do%20Leve%203%2C%20Pague%202%20do%20Queim%C3%A3o%20de%20Dezembro%3F">Quais participam?</a></div>
+<p class="small rv" style="color:#ffd9d6;margin-top:18px">Asa Norte e Asa Sul. Promoção por tempo limitado e enquanto durarem os estoques.</p></div>
+<div class="formula rv" aria-hidden="true"><div class="pot"><b>1</b></div><span class="op">+</span><div class="pot"><b>2</b></div><span class="op">+</span><div class="pot free"><b>3</b></div></div>
+</div></section>
+
+<section class="band" data-kb="1.4,0,0"><div class="wrap">
+<div class="nums">
+<div class="rv"><b data-count="15" data-suf="<em> mil</em>">0</b><span>itens no catálogo</span></div>
+<div class="rv" style="--dl:.08s"><b data-count="30" data-pre="até " data-suf="<em>%</em>">0</b><span>de desconto na loja</span></div>
+<div class="rv" style="--dl:.16s"><b data-count="24" data-suf="<em>h</em>">0</b><span>para a entrega grátis no DF</span></div>
+<div class="rv" style="--dl:.24s"><b data-count="54" data-suf="<em> mil</em>">0</b><span>seguidores no Instagram</span></div>
+</div></div></section>
+
+<section class="band" style="padding-top:0" data-kb="1.4,0,0"><div class="wrap">
+<div class="head"><div><div class="kicker">Por dentro do Atacadão</div><h2 data-split>Prateleira cheia e gente que treina.</h2></div><p class="rv">Arraste ou use as setas para ver as fotos das lojas e do nosso estande.</p></div></div>
+<div class="galw rv" data-gal="gal1"><button class="gbtn prev" aria-label="Foto anterior">←</button><button class="gbtn next" aria-label="Próxima foto">→</button>
+<div class="gal" id="gal1" aria-label="Fotos do Atacadão">
+<figure><img src="img/cliente-cesta.jpg" alt="Cliente com a cesta vermelha do Atacadão cheia de suplementos" loading="lazy"><figcaption>Cesta cheia, bolso tranquilo</figcaption></figure>
+<figure class="wide"><img src="img/estande-bcf.jpg" alt="Estande do Atacadão de Suplemento no Brasília Capital Fitness 2026" loading="lazy"><figcaption>Nosso estande no Capital Fitness 2026</figcaption></figure>
+<figure><img src="img/isobeef.jpg" alt="Potes de proteína Isobeef na vitrine da loja" loading="lazy"><figcaption>Vitrine da loja</figcaption></figure>
+<figure><img src="img/prateleira.jpg" alt="Prateleira de creatinas com etiqueta de 30% off" loading="lazy"><figcaption>Corredor das creatinas</figcaption></figure>
+<figure><img src="img/pre-treino.jpg" alt="Mão segurando um pote de pré-treino" loading="lazy"><figcaption>Pré-treino para quem leva a sério</figcaption></figure>
+<figure><img src="img/team-as.jpg" alt="Produtos sobre o balcão #TEAM AS" loading="lazy"><figcaption>#TEAM AS</figcaption></figure>
+</div></div></section>
+
+<section class="band" style="padding-top:0" data-kb="-1.4,0,0"><div class="wrap split">
+<div class="frame rv"><img src="img/estande-bcf.jpg" alt="Estande do Atacadão em evento fitness em Brasília" loading="lazy"><span class="tag">Time grande</span></div>
+<div><div class="kicker">Parceiro oficial do Gama</div><h2 data-split>Suplementação de time grande.</h2>
+<p class="lead rv" style="margin-top:20px">O Atacadão é a suplementação oficial do Gama, apoiando cada treino e cada jogo. E está nos grandes eventos fitness de Brasília, como o Capital Fitness 2026.</p>
+<a class="btn ghost rv" href="sobre.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Conheça o Atacadão</a></div>
+</div></section>
+
+<section class="band cta" data-kb="1.4,-.4,0" data-kbm="1.4,.8,0"><div class="wrap"><div class="box rv">
+<img class="lg" src="img/logo-as.png" alt="">
+<h2>Bora renovar o estoque?</h2>
+<p class="lead">O whey está acabando, a creatina está no fim e o pré-treino já pede reposição. Chama no WhatsApp que a gente monta seu pedido e entrega grátis em até 24h.</p>
+<div class="row"><a class="btn shine" data-magnet href="https://wa.me/556136863712?text=Oi%2C%20Atacad%C3%A3o%21%20Vim%20pelo%20site%20e%20quero%20ajuda%20para%20escolher%20meus%20suplementos."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Chamar no WhatsApp</a><a class="btn ghost" href="lojas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Ver as lojas</a></div>
+<p class="small" style="margin-top:22px">(61) 3686-3712 · Asa Norte e Asa Sul · Brasília, DF</p>
+</div></div></section>
+</main><footer><div class="wrap">
+<div class="fgrid">
+<div><a class="brand" href="index.html"><img src="img/logo-as.png" alt=""><b>Atacadão<small>de suplemento</small></b></a>
+<p style="margin-top:16px">A rede de suplementos com preço de atacado em Brasília. Lojas na Asa Norte e na Asa Sul, entrega grátis em todo o DF.</p></div>
+<div><h4>Páginas</h4><a href="index.html">Início</a><a href="produtos.html">Produtos</a><a href="ofertas.html">Ofertas</a><a href="lojas.html">Lojas e entrega</a><a href="sobre.html">Quem somos</a></div>
+<div><h4>Lojas</h4><a href="lojas.html#lojas">304 Norte</a><a href="lojas.html#lojas">406/407 Norte</a><a href="lojas.html#lojas">511 Norte</a><a href="lojas.html#lojas">107 Sul</a></div>
+<div><h4>Fale com a gente</h4><a href="https://wa.me/556136863712?text=Oi%2C%20Atacad%C3%A3o%21%20Vim%20pelo%20site%20e%20quero%20ajuda%20para%20escolher%20meus%20suplementos.">WhatsApp (61) 3686-3712</a><a href="https://www.instagram.com/atacadaodesuplemento/">Instagram @atacadaodesuplemento</a><a href="https://chat.whatsapp.com/IhsZZFsGd2l6g48iOXGIUE">Grupo secreto no WhatsApp</a></div>
+</div>
+<div class="fbot"><span>© 2026 Atacadão de Suplemento · Brasília, DF</span><span>Promoções por tempo limitado e enquanto durarem os estoques.</span></div>
+</div></footer>
+<a class="wa-float" href="https://wa.me/556136863712?text=Oi%2C%20Atacad%C3%A3o%21%20Vim%20pelo%20site%20e%20quero%20ajuda%20para%20escolher%20meus%20suplementos." aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
